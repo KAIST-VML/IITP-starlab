@@ -1,0 +1,12 @@
+00102	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/bareteeth
+00079	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/cheeks_in
+00098	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/eyebrow
+00089	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/high_smile
+00077	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/lips_back
+00080	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/lips_up
+00100	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/mouth_down
+00096	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/mouth_extreme
+00100	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/mouth_middle
+00087	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/mouth_open
+00112	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/mouth_side
+00097	/source/inyup/PG2023/deeplearning/anymate_dataset/COMA/FaceTalk_170809_00138_TA/train/anim/mouth_up

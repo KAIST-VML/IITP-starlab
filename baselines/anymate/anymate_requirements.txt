@@ -1,0 +1,12 @@
+open3d==0.18.0
+libigl==2.5.1
+potpourri3d
+robust-laplacian
+#tensorboard==2.19.0
+mediapipe==0.10.10
+trimesh==4.6.5
+transforms3d==0.4.2
+omegaconf==2.3.0
+timm==0.9.16
+chumpy==0.70
+opencv-python==4.5.5.64
